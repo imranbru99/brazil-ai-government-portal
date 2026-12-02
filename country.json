@@ -1,0 +1,2087 @@
+{
+  "name": "Brazil",
+  "slug": "brazil",
+  "iso2": "BR",
+  "accent": "#009C3B",
+  "capital": "Brasília",
+  "officialName": "Federative Republic of Brazil",
+  "tagline": "Brasília files of Lula's second cabinet, from the CPF and the SUS to the ministry of indigenous peoples",
+  "population": "~212 million (2025 estimate)",
+  "departmentsOnline": 31,
+  "languages": [
+    "Portuguese"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "The SUS, the CPF, Bolsa Família, and Gov.br are the names on the forms",
+    "Indigenous peoples, women, and fishing are separate ministries",
+    "States and the Federal District are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health",
+    "ministry-of-education",
+    "ministry-of-finance",
+    "ministry-of-justice-and-public-security",
+    "ministry-of-defense",
+    "ministry-of-foreign-affairs"
+  ],
+  "nationalFocus": "Lula's Brasília cabinet: the CPF, the SUS, Gov.br, and ministries such as indigenous peoples and fishing.",
+  "geo": {
+    "levels": [
+      "State",
+      "Municipality",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Acre",
+        "districts": [
+          {
+            "name": "Rio Branco",
+            "areas": [
+              "Rio Branco",
+              "Cruzeiro do Sul"
+            ]
+          },
+          {
+            "name": "Cruzeiro do Sul",
+            "areas": [
+              "Cruzeiro do Sul",
+              "Rio Branco"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Amazonas",
+        "districts": [
+          {
+            "name": "Manaus",
+            "areas": [
+              "Manaus",
+              "Parintins"
+            ]
+          },
+          {
+            "name": "Parintins",
+            "areas": [
+              "Parintins",
+              "Manaus"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Amapá",
+        "districts": [
+          {
+            "name": "Macapá",
+            "areas": [
+              "Macapá",
+              "Santana"
+            ]
+          },
+          {
+            "name": "Santana",
+            "areas": [
+              "Santana",
+              "Macapá"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pará",
+        "districts": [
+          {
+            "name": "Belém",
+            "areas": [
+              "Belém",
+              "Santarém"
+            ]
+          },
+          {
+            "name": "Santarém",
+            "areas": [
+              "Santarém",
+              "Belém"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rondônia",
+        "districts": [
+          {
+            "name": "Porto Velho",
+            "areas": [
+              "Porto Velho",
+              "Ji-Paraná"
+            ]
+          },
+          {
+            "name": "Ji-Paraná",
+            "areas": [
+              "Ji-Paraná",
+              "Porto Velho"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Roraima",
+        "districts": [
+          {
+            "name": "Boa Vista",
+            "areas": [
+              "Boa Vista",
+              "Rorainópolis"
+            ]
+          },
+          {
+            "name": "Rorainópolis",
+            "areas": [
+              "Rorainópolis",
+              "Boa Vista"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tocantins",
+        "districts": [
+          {
+            "name": "Palmas",
+            "areas": [
+              "Palmas",
+              "Araguaína"
+            ]
+          },
+          {
+            "name": "Araguaína",
+            "areas": [
+              "Araguaína",
+              "Palmas"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maranhão",
+        "districts": [
+          {
+            "name": "São Luís",
+            "areas": [
+              "São Luís",
+              "Imperatriz"
+            ]
+          },
+          {
+            "name": "Imperatriz",
+            "areas": [
+              "Imperatriz",
+              "São Luís"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Piauí",
+        "districts": [
+          {
+            "name": "Teresina",
+            "areas": [
+              "Teresina",
+              "Parnaíba"
+            ]
+          },
+          {
+            "name": "Parnaíba",
+            "areas": [
+              "Parnaíba",
+              "Teresina"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ceará",
+        "districts": [
+          {
+            "name": "Fortaleza",
+            "areas": [
+              "Fortaleza",
+              "Juazeiro do Norte"
+            ]
+          },
+          {
+            "name": "Juazeiro do Norte",
+            "areas": [
+              "Juazeiro do Norte",
+              "Fortaleza"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rio Grande do Norte",
+        "districts": [
+          {
+            "name": "Natal",
+            "areas": [
+              "Natal",
+              "Mossoró"
+            ]
+          },
+          {
+            "name": "Mossoró",
+            "areas": [
+              "Mossoró",
+              "Natal"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paraíba",
+        "districts": [
+          {
+            "name": "João Pessoa",
+            "areas": [
+              "João Pessoa",
+              "Campina Grande"
+            ]
+          },
+          {
+            "name": "Campina Grande",
+            "areas": [
+              "Campina Grande",
+              "João Pessoa"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pernambuco",
+        "districts": [
+          {
+            "name": "Recife",
+            "areas": [
+              "Recife",
+              "Caruaru"
+            ]
+          },
+          {
+            "name": "Caruaru",
+            "areas": [
+              "Caruaru",
+              "Recife"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Alagoas",
+        "districts": [
+          {
+            "name": "Maceió",
+            "areas": [
+              "Maceió",
+              "Arapiraca"
+            ]
+          },
+          {
+            "name": "Arapiraca",
+            "areas": [
+              "Arapiraca",
+              "Maceió"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sergipe",
+        "districts": [
+          {
+            "name": "Aracaju",
+            "areas": [
+              "Aracaju",
+              "Nossa Senhora do Socorro"
+            ]
+          },
+          {
+            "name": "Nossa Senhora do Socorro",
+            "areas": [
+              "Nossa Senhora do Socorro",
+              "Aracaju"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bahia",
+        "districts": [
+          {
+            "name": "Salvador",
+            "areas": [
+              "Salvador",
+              "Feira de Santana"
+            ]
+          },
+          {
+            "name": "Feira de Santana",
+            "areas": [
+              "Feira de Santana",
+              "Salvador"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Minas Gerais",
+        "districts": [
+          {
+            "name": "Belo Horizonte",
+            "areas": [
+              "Belo Horizonte",
+              "Uberlândia"
+            ]
+          },
+          {
+            "name": "Uberlândia",
+            "areas": [
+              "Uberlândia",
+              "Belo Horizonte"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Espírito Santo",
+        "districts": [
+          {
+            "name": "Vitória",
+            "areas": [
+              "Vitória",
+              "Vila Velha"
+            ]
+          },
+          {
+            "name": "Vila Velha",
+            "areas": [
+              "Vila Velha",
+              "Vitória"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rio de Janeiro",
+        "districts": [
+          {
+            "name": "Rio de Janeiro",
+            "areas": [
+              "Rio de Janeiro",
+              "Niterói"
+            ]
+          },
+          {
+            "name": "Niterói",
+            "areas": [
+              "Niterói",
+              "Rio de Janeiro"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "São Paulo",
+        "districts": [
+          {
+            "name": "São Paulo",
+            "areas": [
+              "São Paulo",
+              "Campinas"
+            ]
+          },
+          {
+            "name": "Campinas",
+            "areas": [
+              "Campinas",
+              "São Paulo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Paraná",
+        "districts": [
+          {
+            "name": "Curitiba",
+            "areas": [
+              "Curitiba",
+              "Londrina"
+            ]
+          },
+          {
+            "name": "Londrina",
+            "areas": [
+              "Londrina",
+              "Curitiba"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Santa Catarina",
+        "districts": [
+          {
+            "name": "Florianópolis",
+            "areas": [
+              "Florianópolis",
+              "Joinville"
+            ]
+          },
+          {
+            "name": "Joinville",
+            "areas": [
+              "Joinville",
+              "Florianópolis"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rio Grande do Sul",
+        "districts": [
+          {
+            "name": "Porto Alegre",
+            "areas": [
+              "Porto Alegre",
+              "Caxias do Sul"
+            ]
+          },
+          {
+            "name": "Caxias do Sul",
+            "areas": [
+              "Caxias do Sul",
+              "Porto Alegre"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mato Grosso do Sul",
+        "districts": [
+          {
+            "name": "Campo Grande",
+            "areas": [
+              "Campo Grande",
+              "Dourados"
+            ]
+          },
+          {
+            "name": "Dourados",
+            "areas": [
+              "Dourados",
+              "Campo Grande"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Mato Grosso",
+        "districts": [
+          {
+            "name": "Cuiabá",
+            "areas": [
+              "Cuiabá",
+              "Rondonópolis"
+            ]
+          },
+          {
+            "name": "Rondonópolis",
+            "areas": [
+              "Rondonópolis",
+              "Cuiabá"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Goiás",
+        "districts": [
+          {
+            "name": "Goiânia",
+            "areas": [
+              "Goiânia",
+              "Anápolis"
+            ]
+          },
+          {
+            "name": "Anápolis",
+            "areas": [
+              "Anápolis",
+              "Goiânia"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Federal District",
+        "districts": [
+          {
+            "name": "Brasília",
+            "areas": [
+              "Brasília",
+              "Ceilândia"
+            ]
+          },
+          {
+            "name": "Ceilândia",
+            "areas": [
+              "Ceilândia",
+              "Brasília"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal presidential republic. The president is head of state and head of government. States have their own governors, and several services that look national, such as schooling details, are shared with states and municipalities.",
+  "executive": "Verified 2 December 2026: President Luiz Inácio Lula da Silva, in his second cabinet. Alexandre Padilha has held health since 10 March 2025. Leonardo Barchini has held education since 2 April 2026. Bruno Moretti has held planning and budget since 1 April 2026.",
+  "repoDescription": "Brazil portal for Lula's Brasília cabinet: the CPF, the SUS, and the ministry of indigenous peoples. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Second_cabinet_of_Luiz_In%C3%A1cio_Lula_da_Silva",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health",
+      "name": "Ministry of Health",
+      "description": "Alexandre Padilha has held health since 10 March 2025. The public system is the SUS.",
+      "icon": "HeartPulse",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cartão SUS",
+          "description": "Cartão SUS is filed with Ministry of Health. Alexandre Padilha has held health since 10 March 2025. The public system is the SUS."
+        },
+        {
+          "name": "Hospital referral in the SUS",
+          "description": "Hospital referral in the SUS is filed with Ministry of Health. Alexandre Padilha has held health since 10 March 2025. The public system is the SUS."
+        },
+        {
+          "name": "Vaccination booklet",
+          "description": "Vaccination booklet is filed with Ministry of Health. Alexandre Padilha has held health since 10 March 2025. The public system is the SUS."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Cartão SUS file, so Ministry of Health sends the applicant back.",
+        "Hospital referral in the SUS slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Vaccination booklet was issued without the stamp Ministry of Health requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Health will not open a Cartão SUS file from a phone photo alone.",
+        "Keep the stamped receipt for Hospital referral in the SUS with the CPF until Ministry of Health marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cartão SUS",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cartão SUS",
+              "body": "Alexandre Padilha has held health since 10 March 2025. The public system is the SUS. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Cartão SUS form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cartão SUS receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-education",
+      "name": "Ministry of Education",
+      "description": "Leonardo Barchini has held education since 2 April 2026, after Camilo Santana. Residents open the file in Brasília and must show the CPF.",
+      "icon": "GraduationCap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "ENEM registration",
+          "description": "ENEM registration is filed with Ministry of Education. Leonardo Barchini has held education since 2 April 2026, after Camilo Santana. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "School census extract",
+          "description": "School census extract is filed with Ministry of Education. Leonardo Barchini has held education since 2 April 2026, after Camilo Santana. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Teacher appointment",
+          "description": "Teacher appointment is filed with Ministry of Education. Leonardo Barchini has held education since 2 April 2026, after Camilo Santana. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the ENEM registration file, so Ministry of Education sends the applicant back.",
+        "School census extract slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Teacher appointment was issued without the stamp Ministry of Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Education will not open a ENEM registration file from a phone photo alone.",
+        "Keep the stamped receipt for School census extract with the CPF until Ministry of Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ENEM registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for ENEM registration",
+              "body": "Leonardo Barchini has held education since 2 April 2026, after Camilo Santana. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the ENEM registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the ENEM registration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-finance",
+      "name": "Ministry of Finance",
+      "description": "Finance runs the Receita Federal. The CPF is the number on every tax file. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Banknote",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "CPF query",
+          "description": "CPF query is filed with Ministry of Finance. Finance runs the Receita Federal. The CPF is the number on every tax file. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Receita Federal declaration",
+          "description": "Receita Federal declaration is filed with Ministry of Finance. Finance runs the Receita Federal. The CPF is the number on every tax file. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Customs declaration",
+          "description": "Customs declaration is filed with Ministry of Finance. Finance runs the Receita Federal. The CPF is the number on every tax file. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the CPF query file, so Ministry of Finance sends the applicant back.",
+        "Receita Federal declaration slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Customs declaration was issued without the stamp Ministry of Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Finance will not open a CPF query file from a phone photo alone.",
+        "Keep the stamped receipt for Receita Federal declaration with the CPF until Ministry of Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CPF query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CPF query",
+              "body": "Finance runs the Receita Federal. The CPF is the number on every tax file. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the CPF query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CPF query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice-and-public-security",
+      "name": "Ministry of Justice and Public Security",
+      "description": "Justice and public security are one ministry, covering the federal police. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Certidão de antecedentes",
+          "description": "Certidão de antecedentes is filed with Ministry of Justice and Public Security. Justice and public security are one ministry, covering the federal police. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Federal police clearance",
+          "description": "Federal police clearance is filed with Ministry of Justice and Public Security. Justice and public security are one ministry, covering the federal police. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Public-security report",
+          "description": "Public-security report is filed with Ministry of Justice and Public Security. Justice and public security are one ministry, covering the federal police. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Certidão de antecedentes file, so Ministry of Justice and Public Security sends the applicant back.",
+        "Federal police clearance slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Public-security report was issued without the stamp Ministry of Justice and Public Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Justice and Public Security will not open a Certidão de antecedentes file from a phone photo alone.",
+        "Keep the stamped receipt for Federal police clearance with the CPF until Ministry of Justice and Public Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certidão de antecedentes",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certidão de antecedentes",
+              "body": "Justice and public security are one ministry, covering the federal police. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Certidão de antecedentes form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certidão de antecedentes receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-defense",
+      "name": "Ministry of Defense",
+      "description": "Defence handles service papers for the armed forces. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Shield",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Military service certificate",
+          "description": "Military service certificate is filed with Ministry of Defense. Defence handles service papers for the armed forces. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Defence clearance",
+          "description": "Defence clearance is filed with Ministry of Defense. Defence handles service papers for the armed forces. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Veteran note",
+          "description": "Veteran note is filed with Ministry of Defense. Defence handles service papers for the armed forces. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Military service certificate file, so Ministry of Defense sends the applicant back.",
+        "Defence clearance slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Veteran note was issued without the stamp Ministry of Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Defense will not open a Military service certificate file from a phone photo alone.",
+        "Keep the stamped receipt for Defence clearance with the CPF until Ministry of Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military service certificate",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Military service certificate",
+              "body": "Defence handles service papers for the armed forces. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Military service certificate form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Military service certificate receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Foreign affairs is still called Itamaraty in Brasília. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is filed with Ministry of Foreign Affairs. Foreign affairs is still called Itamaraty in Brasília. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Passport application",
+          "description": "Passport application is filed with Ministry of Foreign Affairs. Foreign affairs is still called Itamaraty in Brasília. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Itamaraty legalisation",
+          "description": "Itamaraty legalisation is filed with Ministry of Foreign Affairs. Foreign affairs is still called Itamaraty in Brasília. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Consular registration file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Passport application slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Itamaraty legalisation was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Foreign Affairs will not open a Consular registration file from a phone photo alone.",
+        "Keep the stamped receipt for Passport application with the CPF until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Consular registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Consular registration",
+              "body": "Foreign affairs is still called Itamaraty in Brasília. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Consular registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Consular registration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-planning-and-budget",
+      "name": "Ministry of Planning and Budget",
+      "description": "Bruno Moretti has held planning and budget since 1 April 2026. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Budget extract",
+          "description": "Budget extract is filed with Ministry of Planning and Budget. Bruno Moretti has held planning and budget since 1 April 2026. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Planning programme query",
+          "description": "Planning programme query is filed with Ministry of Planning and Budget. Bruno Moretti has held planning and budget since 1 April 2026. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Federal investment note",
+          "description": "Federal investment note is filed with Ministry of Planning and Budget. Bruno Moretti has held planning and budget since 1 April 2026. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Budget extract file, so Ministry of Planning and Budget sends the applicant back.",
+        "Planning programme query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Federal investment note was issued without the stamp Ministry of Planning and Budget requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Planning and Budget will not open a Budget extract file from a phone photo alone.",
+        "Keep the stamped receipt for Planning programme query with the CPF until Ministry of Planning and Budget marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Budget extract",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Budget extract",
+              "body": "Bruno Moretti has held planning and budget since 1 April 2026. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Budget extract form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Budget extract receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-development-industry-trade-and-services",
+      "name": "Ministry of Development, Industry, Trade and Services",
+      "description": "Development, industry, trade, and services are one ministry. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Factory",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Company registration pointer",
+          "description": "Company registration pointer is filed with Ministry of Development, Industry, Trade and Services. Development, industry, trade, and services are one ministry. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Industrial licence",
+          "description": "Industrial licence is filed with Ministry of Development, Industry, Trade and Services. Development, industry, trade, and services are one ministry. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Trade remedy query",
+          "description": "Trade remedy query is filed with Ministry of Development, Industry, Trade and Services. Development, industry, trade, and services are one ministry. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Company registration pointer file, so Ministry of Development, Industry, Trade and Services sends the applicant back.",
+        "Industrial licence slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Trade remedy query was issued without the stamp Ministry of Development, Industry, Trade and Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Development, Industry, Trade and Services will not open a Company registration pointer file from a phone photo alone.",
+        "Keep the stamped receipt for Industrial licence with the CPF until Ministry of Development, Industry, Trade and Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Company registration pointer",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Company registration pointer",
+              "body": "Development, industry, trade, and services are one ministry. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Company registration pointer form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Company registration pointer receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-mines-and-energy",
+      "name": "Ministry of Mines and Energy",
+      "description": "Mines and energy cover the grid and mineral titles. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Zap",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Electricity account query",
+          "description": "Electricity account query is filed with Ministry of Mines and Energy. Mines and energy cover the grid and mineral titles. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Mining licence",
+          "description": "Mining licence is filed with Ministry of Mines and Energy. Mines and energy cover the grid and mineral titles. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Energy permit",
+          "description": "Energy permit is filed with Ministry of Mines and Energy. Mines and energy cover the grid and mineral titles. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Electricity account query file, so Ministry of Mines and Energy sends the applicant back.",
+        "Mining licence slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Energy permit was issued without the stamp Ministry of Mines and Energy requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Mines and Energy will not open a Electricity account query file from a phone photo alone.",
+        "Keep the stamped receipt for Mining licence with the CPF until Ministry of Mines and Energy marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Electricity account query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Electricity account query",
+              "body": "Mines and energy cover the grid and mineral titles. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Electricity account query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Electricity account query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-and-livestock",
+      "name": "Ministry of Agriculture and Livestock",
+      "description": "Agriculture and livestock issue the sanitary certificates exporters need. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Wheat",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is filed with Ministry of Agriculture and Livestock. Agriculture and livestock issue the sanitary certificates exporters need. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Livestock transit guide",
+          "description": "Livestock transit guide is filed with Ministry of Agriculture and Livestock. Agriculture and livestock issue the sanitary certificates exporters need. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "MAPA certificate",
+          "description": "MAPA certificate is filed with Ministry of Agriculture and Livestock. Agriculture and livestock issue the sanitary certificates exporters need. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Farmer registration file, so Ministry of Agriculture and Livestock sends the applicant back.",
+        "Livestock transit guide slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for MAPA certificate was issued without the stamp Ministry of Agriculture and Livestock requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Agriculture and Livestock will not open a Farmer registration file from a phone photo alone.",
+        "Keep the stamped receipt for Livestock transit guide with the CPF until Ministry of Agriculture and Livestock marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Farmer registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Farmer registration",
+              "body": "Agriculture and livestock issue the sanitary certificates exporters need. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Farmer registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Farmer registration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-development-and-assistance-family-and-fight-against-hunger",
+      "name": "Ministry of Social Development and Assistance, Family and Fight against Hunger",
+      "description": "Bolsa Família and the Cadastro Único sit in this ministry. Residents open the file in Brasília and must show the CPF.",
+      "icon": "HandHeart",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Bolsa Família query",
+          "description": "Bolsa Família query is filed with Ministry of Social Development and Assistance, Family and Fight against Hunger. Bolsa Família and the Cadastro Único sit in this ministry. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Cadastro Único update",
+          "description": "Cadastro Único update is filed with Ministry of Social Development and Assistance, Family and Fight against Hunger. Bolsa Família and the Cadastro Único sit in this ministry. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Food assistance file",
+          "description": "Food assistance file is filed with Ministry of Social Development and Assistance, Family and Fight against Hunger. Bolsa Família and the Cadastro Único sit in this ministry. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Bolsa Família query file, so Ministry of Social Development and Assistance, Family and Fight against Hunger sends the applicant back.",
+        "Cadastro Único update slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Food assistance file was issued without the stamp Ministry of Social Development and Assistance, Family and Fight against Hunger requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Social Development and Assistance, Family and Fight against Hunger will not open a Bolsa Família query file from a phone photo alone.",
+        "Keep the stamped receipt for Cadastro Único update with the CPF until Ministry of Social Development and Assistance, Family and Fight against Hunger marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Bolsa Família query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Bolsa Família query",
+              "body": "Bolsa Família and the Cadastro Único sit in this ministry. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Bolsa Família query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Bolsa Família query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-labour-and-employment",
+      "name": "Ministry of Labour and Employment",
+      "description": "Labour and employment hold the work card and unemployment insurance. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Carteira de trabalho query",
+          "description": "Carteira de trabalho query is filed with Ministry of Labour and Employment. Labour and employment hold the work card and unemployment insurance. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Labour complaint",
+          "description": "Labour complaint is filed with Ministry of Labour and Employment. Labour and employment hold the work card and unemployment insurance. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Unemployment insurance",
+          "description": "Unemployment insurance is filed with Ministry of Labour and Employment. Labour and employment hold the work card and unemployment insurance. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Carteira de trabalho query file, so Ministry of Labour and Employment sends the applicant back.",
+        "Labour complaint slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Unemployment insurance was issued without the stamp Ministry of Labour and Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Labour and Employment will not open a Carteira de trabalho query file from a phone photo alone.",
+        "Keep the stamped receipt for Labour complaint with the CPF until Ministry of Labour and Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carteira de trabalho query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carteira de trabalho query",
+              "body": "Labour and employment hold the work card and unemployment insurance. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Carteira de trabalho query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carteira de trabalho query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-social-security",
+      "name": "Ministry of Social Security",
+      "description": "Social security is the INSS, separate from labour. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Receipt",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "INSS benefit query",
+          "description": "INSS benefit query is filed with Ministry of Social Security. Social security is the INSS, separate from labour. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Retirement file",
+          "description": "Retirement file is filed with Ministry of Social Security. Social security is the INSS, separate from labour. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Contribution extract",
+          "description": "Contribution extract is filed with Ministry of Social Security. Social security is the INSS, separate from labour. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the INSS benefit query file, so Ministry of Social Security sends the applicant back.",
+        "Retirement file slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Contribution extract was issued without the stamp Ministry of Social Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Social Security will not open a INSS benefit query file from a phone photo alone.",
+        "Keep the stamped receipt for Retirement file with the CPF until Ministry of Social Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File INSS benefit query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for INSS benefit query",
+              "body": "Social security is the INSS, separate from labour. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the INSS benefit query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the INSS benefit query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-cities",
+      "name": "Ministry of Cities",
+      "description": "Cities covers housing and sanitation programmes. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Housing programme file",
+          "description": "Housing programme file is filed with Ministry of Cities. Cities covers housing and sanitation programmes. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Urban plan query",
+          "description": "Urban plan query is filed with Ministry of Cities. Cities covers housing and sanitation programmes. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Sanitation project note",
+          "description": "Sanitation project note is filed with Ministry of Cities. Cities covers housing and sanitation programmes. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Housing programme file file, so Ministry of Cities sends the applicant back.",
+        "Urban plan query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sanitation project note was issued without the stamp Ministry of Cities requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Cities will not open a Housing programme file file from a phone photo alone.",
+        "Keep the stamped receipt for Urban plan query with the CPF until Ministry of Cities marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Housing programme file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Housing programme file",
+              "body": "Cities covers housing and sanitation programmes. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Housing programme file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Housing programme file receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-transport",
+      "name": "Ministry of Transport",
+      "description": "Transport covers federal roads and rail, separate from ports. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Train",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Road concession complaint",
+          "description": "Road concession complaint is filed with Ministry of Transport. Transport covers federal roads and rail, separate from ports. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Transport permit",
+          "description": "Transport permit is filed with Ministry of Transport. Transport covers federal roads and rail, separate from ports. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Railway query",
+          "description": "Railway query is filed with Ministry of Transport. Transport covers federal roads and rail, separate from ports. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Road concession complaint file, so Ministry of Transport sends the applicant back.",
+        "Transport permit slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Railway query was issued without the stamp Ministry of Transport requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Transport will not open a Road concession complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Transport permit with the CPF until Ministry of Transport marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road concession complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Road concession complaint",
+              "body": "Transport covers federal roads and rail, separate from ports. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Road concession complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Road concession complaint receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-integration-and-regional-development",
+      "name": "Ministry of Integration and Regional Development",
+      "description": "Integration and regional development handle drought and civil defence funds. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Globe",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Drought relief file",
+          "description": "Drought relief file is filed with Ministry of Integration and Regional Development. Integration and regional development handle drought and civil defence funds. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Regional project query",
+          "description": "Regional project query is filed with Ministry of Integration and Regional Development. Integration and regional development handle drought and civil defence funds. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Civil defence note",
+          "description": "Civil defence note is filed with Ministry of Integration and Regional Development. Integration and regional development handle drought and civil defence funds. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Drought relief file file, so Ministry of Integration and Regional Development sends the applicant back.",
+        "Regional project query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Civil defence note was issued without the stamp Ministry of Integration and Regional Development requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Integration and Regional Development will not open a Drought relief file file from a phone photo alone.",
+        "Keep the stamped receipt for Regional project query with the CPF until Ministry of Integration and Regional Development marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Drought relief file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Drought relief file",
+              "body": "Integration and regional development handle drought and civil defence funds. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Drought relief file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Drought relief file receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-environment-and-climate-change",
+      "name": "Ministry of Environment and Climate Change",
+      "description": "Environment and climate change is the IBAMA counter. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Trees",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "IBAMA licence query",
+          "description": "IBAMA licence query is filed with Ministry of Environment and Climate Change. Environment and climate change is the IBAMA counter. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Environmental fine appeal",
+          "description": "Environmental fine appeal is filed with Ministry of Environment and Climate Change. Environment and climate change is the IBAMA counter. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Climate project note",
+          "description": "Climate project note is filed with Ministry of Environment and Climate Change. Environment and climate change is the IBAMA counter. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the IBAMA licence query file, so Ministry of Environment and Climate Change sends the applicant back.",
+        "Environmental fine appeal slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Climate project note was issued without the stamp Ministry of Environment and Climate Change requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Environment and Climate Change will not open a IBAMA licence query file from a phone photo alone.",
+        "Keep the stamped receipt for Environmental fine appeal with the CPF until Ministry of Environment and Climate Change marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File IBAMA licence query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for IBAMA licence query",
+              "body": "Environment and climate change is the IBAMA counter. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the IBAMA licence query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the IBAMA licence query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-science-technology-and-innovation",
+      "name": "Ministry of Science, Technology and Innovation",
+      "description": "Science, technology, and innovation fund research through CNPq and Finep. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Research grant file",
+          "description": "Research grant file is filed with Ministry of Science, Technology and Innovation. Science, technology, and innovation fund research through CNPq and Finep. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "CNPq query",
+          "description": "CNPq query is filed with Ministry of Science, Technology and Innovation. Science, technology, and innovation fund research through CNPq and Finep. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Technology permit",
+          "description": "Technology permit is filed with Ministry of Science, Technology and Innovation. Science, technology, and innovation fund research through CNPq and Finep. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Research grant file file, so Ministry of Science, Technology and Innovation sends the applicant back.",
+        "CNPq query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Technology permit was issued without the stamp Ministry of Science, Technology and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Science, Technology and Innovation will not open a Research grant file file from a phone photo alone.",
+        "Keep the stamped receipt for CNPq query with the CPF until Ministry of Science, Technology and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Research grant file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Research grant file",
+              "body": "Science, technology, and innovation fund research through CNPq and Finep. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Research grant file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Research grant file receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-management-and-innovation-in-public-services",
+      "name": "Ministry of Management and Innovation in Public Services",
+      "description": "Gov.br accounts are this ministry's public-service desk. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Building2",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Gov.br account",
+          "description": "Gov.br account is filed with Ministry of Management and Innovation in Public Services. Gov.br accounts are this ministry's public-service desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Federal civil service record",
+          "description": "Federal civil service record is filed with Ministry of Management and Innovation in Public Services. Gov.br accounts are this ministry's public-service desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Digital service complaint",
+          "description": "Digital service complaint is filed with Ministry of Management and Innovation in Public Services. Gov.br accounts are this ministry's public-service desk. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Gov.br account file, so Ministry of Management and Innovation in Public Services sends the applicant back.",
+        "Federal civil service record slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Digital service complaint was issued without the stamp Ministry of Management and Innovation in Public Services requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Management and Innovation in Public Services will not open a Gov.br account file from a phone photo alone.",
+        "Keep the stamped receipt for Federal civil service record with the CPF until Ministry of Management and Innovation in Public Services marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Gov.br account",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Gov.br account",
+              "body": "Gov.br accounts are this ministry's public-service desk. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Gov.br account form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Gov.br account receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communications",
+      "name": "Ministry of Communications",
+      "description": "Communications covers broadcasting and connectivity. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Radio",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Broadcast licence query",
+          "description": "Broadcast licence query is filed with Ministry of Communications. Communications covers broadcasting and connectivity. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Postal complaint",
+          "description": "Postal complaint is filed with Ministry of Communications. Communications covers broadcasting and connectivity. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Connectivity project note",
+          "description": "Connectivity project note is filed with Ministry of Communications. Communications covers broadcasting and connectivity. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Broadcast licence query file, so Ministry of Communications sends the applicant back.",
+        "Postal complaint slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Connectivity project note was issued without the stamp Ministry of Communications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Communications will not open a Broadcast licence query file from a phone photo alone.",
+        "Keep the stamped receipt for Postal complaint with the CPF until Ministry of Communications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Broadcast licence query",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Broadcast licence query",
+              "body": "Communications covers broadcasting and connectivity. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Broadcast licence query form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Broadcast licence query receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agrarian-development-and-family-farming",
+      "name": "Ministry of Agrarian Development and Family Farming",
+      "description": "Agrarian development and family farming are separate from the big agriculture ministry.",
+      "icon": "Leaf",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Family-farm declaration",
+          "description": "Family-farm declaration is filed with Ministry of Agrarian Development and Family Farming. Agrarian development and family farming are separate from the big agriculture ministry."
+        },
+        {
+          "name": "Land-reform file",
+          "description": "Land-reform file is filed with Ministry of Agrarian Development and Family Farming. Agrarian development and family farming are separate from the big agriculture ministry."
+        },
+        {
+          "name": "Pronaf credit query",
+          "description": "Pronaf credit query is filed with Ministry of Agrarian Development and Family Farming. Agrarian development and family farming are separate from the big agriculture ministry."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Family-farm declaration file, so Ministry of Agrarian Development and Family Farming sends the applicant back.",
+        "Land-reform file slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Pronaf credit query was issued without the stamp Ministry of Agrarian Development and Family Farming requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Agrarian Development and Family Farming will not open a Family-farm declaration file from a phone photo alone.",
+        "Keep the stamped receipt for Land-reform file with the CPF until Ministry of Agrarian Development and Family Farming marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Family-farm declaration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Family-farm declaration",
+              "body": "Agrarian development and family farming are separate from the big agriculture ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Family-farm declaration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Family-farm declaration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-ports-and-airports",
+      "name": "Ministry of Ports and Airports",
+      "description": "Ports and airports are their own ministry, not inside transport. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Ship",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Port pass",
+          "description": "Port pass is filed with Ministry of Ports and Airports. Ports and airports are their own ministry, not inside transport. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Airport concession query",
+          "description": "Airport concession query is filed with Ministry of Ports and Airports. Ports and airports are their own ministry, not inside transport. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Seafarer note",
+          "description": "Seafarer note is filed with Ministry of Ports and Airports. Ports and airports are their own ministry, not inside transport. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Port pass file, so Ministry of Ports and Airports sends the applicant back.",
+        "Airport concession query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Seafarer note was issued without the stamp Ministry of Ports and Airports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Ports and Airports will not open a Port pass file from a phone photo alone.",
+        "Keep the stamped receipt for Airport concession query with the CPF until Ministry of Ports and Airports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Port pass",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Port pass",
+              "body": "Ports and airports are their own ministry, not inside transport. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Port pass form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Port pass receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-human-rights-and-citizenship",
+      "name": "Ministry of Human Rights and Citizenship",
+      "description": "Human rights and citizenship take Disque 100 referrals. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Scale",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Human-rights complaint",
+          "description": "Human-rights complaint is filed with Ministry of Human Rights and Citizenship. Human rights and citizenship take Disque 100 referrals. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Disque 100 referral",
+          "description": "Disque 100 referral is filed with Ministry of Human Rights and Citizenship. Human rights and citizenship take Disque 100 referrals. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Citizenship document note",
+          "description": "Citizenship document note is filed with Ministry of Human Rights and Citizenship. Human rights and citizenship take Disque 100 referrals. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Human-rights complaint file, so Ministry of Human Rights and Citizenship sends the applicant back.",
+        "Disque 100 referral slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Citizenship document note was issued without the stamp Ministry of Human Rights and Citizenship requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Human Rights and Citizenship will not open a Human-rights complaint file from a phone photo alone.",
+        "Keep the stamped receipt for Disque 100 referral with the CPF until Ministry of Human Rights and Citizenship marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Human-rights complaint",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Human-rights complaint",
+              "body": "Human rights and citizenship take Disque 100 referrals. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Human-rights complaint form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Human-rights complaint receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-women",
+      "name": "Ministry of Women",
+      "description": "Women is a full ministry in Lula's cabinet. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Women's police referral",
+          "description": "Women's police referral is filed with Ministry of Women. Women is a full ministry in Lula's cabinet. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Protection measure note",
+          "description": "Protection measure note is filed with Ministry of Women. Women is a full ministry in Lula's cabinet. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Women's programme file",
+          "description": "Women's programme file is filed with Ministry of Women. Women is a full ministry in Lula's cabinet. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Women's police referral file, so Ministry of Women sends the applicant back.",
+        "Protection measure note slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Women's programme file was issued without the stamp Ministry of Women requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Women will not open a Women's police referral file from a phone photo alone.",
+        "Keep the stamped receipt for Protection measure note with the CPF until Ministry of Women marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Women's police referral",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Women's police referral",
+              "body": "Women is a full ministry in Lula's cabinet. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Women's police referral form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Women's police referral receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-racial-equality",
+      "name": "Ministry of Racial Equality",
+      "description": "Racial equality is a full ministry, not a unit inside another desk. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Racial equality programme",
+          "description": "Racial equality programme is filed with Ministry of Racial Equality. Racial equality is a full ministry, not a unit inside another desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Quota certificate query",
+          "description": "Quota certificate query is filed with Ministry of Racial Equality. Racial equality is a full ministry, not a unit inside another desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Community file",
+          "description": "Community file is filed with Ministry of Racial Equality. Racial equality is a full ministry, not a unit inside another desk. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Racial equality programme file, so Ministry of Racial Equality sends the applicant back.",
+        "Quota certificate query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Community file was issued without the stamp Ministry of Racial Equality requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Racial Equality will not open a Racial equality programme file from a phone photo alone.",
+        "Keep the stamped receipt for Quota certificate query with the CPF until Ministry of Racial Equality marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Racial equality programme",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Racial equality programme",
+              "body": "Racial equality is a full ministry, not a unit inside another desk. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Racial equality programme form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Racial equality programme receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-indigenous-peoples",
+      "name": "Ministry of Indigenous Peoples",
+      "description": "Indigenous peoples is a ministry of its own, with FUNAI in its orbit. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Mountain",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Indigenous land file",
+          "description": "Indigenous land file is filed with Ministry of Indigenous Peoples. Indigenous peoples is a ministry of its own, with FUNAI in its orbit. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "FUNAI protocol",
+          "description": "FUNAI protocol is filed with Ministry of Indigenous Peoples. Indigenous peoples is a ministry of its own, with FUNAI in its orbit. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Community health pointer",
+          "description": "Community health pointer is filed with Ministry of Indigenous Peoples. Indigenous peoples is a ministry of its own, with FUNAI in its orbit. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Indigenous land file file, so Ministry of Indigenous Peoples sends the applicant back.",
+        "FUNAI protocol slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Community health pointer was issued without the stamp Ministry of Indigenous Peoples requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Indigenous Peoples will not open a Indigenous land file file from a phone photo alone.",
+        "Keep the stamped receipt for FUNAI protocol with the CPF until Ministry of Indigenous Peoples marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Indigenous land file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Indigenous land file",
+              "body": "Indigenous peoples is a ministry of its own, with FUNAI in its orbit. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Indigenous land file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Indigenous land file receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-culture",
+      "name": "Ministry of Culture",
+      "description": "Culture is a ministry again, after years of being folded elsewhere. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Landmark",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cultural incentive file",
+          "description": "Cultural incentive file is filed with Ministry of Culture. Culture is a ministry again, after years of being folded elsewhere. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Heritage permit",
+          "description": "Heritage permit is filed with Ministry of Culture. Culture is a ministry again, after years of being folded elsewhere. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Artist grant",
+          "description": "Artist grant is filed with Ministry of Culture. Culture is a ministry again, after years of being folded elsewhere. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Cultural incentive file file, so Ministry of Culture sends the applicant back.",
+        "Heritage permit slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Artist grant was issued without the stamp Ministry of Culture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Culture will not open a Cultural incentive file file from a phone photo alone.",
+        "Keep the stamped receipt for Heritage permit with the CPF until Ministry of Culture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cultural incentive file",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cultural incentive file",
+              "body": "Culture is a ministry again, after years of being folded elsewhere. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Cultural incentive file form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cultural incentive file receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-tourism",
+      "name": "Ministry of Tourism",
+      "description": "Tourism uses the Cadastur register. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Plane",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Cadastur registration",
+          "description": "Cadastur registration is filed with Ministry of Tourism. Tourism uses the Cadastur register. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Hotel classification",
+          "description": "Hotel classification is filed with Ministry of Tourism. Tourism uses the Cadastur register. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Tourism incentive query",
+          "description": "Tourism incentive query is filed with Ministry of Tourism. Tourism uses the Cadastur register. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Cadastur registration file, so Ministry of Tourism sends the applicant back.",
+        "Hotel classification slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Tourism incentive query was issued without the stamp Ministry of Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Tourism will not open a Cadastur registration file from a phone photo alone.",
+        "Keep the stamped receipt for Hotel classification with the CPF until Ministry of Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Cadastur registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Cadastur registration",
+              "body": "Tourism uses the Cadastur register. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Cadastur registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Cadastur registration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sports",
+      "name": "Ministry of Sports",
+      "description": "Sports is a ministry, separate from education. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Users",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Athlete grant",
+          "description": "Athlete grant is filed with Ministry of Sports. Sports is a ministry, separate from education. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Federation recognition",
+          "description": "Federation recognition is filed with Ministry of Sports. Sports is a ministry, separate from education. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Sports event permit",
+          "description": "Sports event permit is filed with Ministry of Sports. Sports is a ministry, separate from education. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Athlete grant file, so Ministry of Sports sends the applicant back.",
+        "Federation recognition slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Sports event permit was issued without the stamp Ministry of Sports requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Sports will not open a Athlete grant file from a phone photo alone.",
+        "Keep the stamped receipt for Federation recognition with the CPF until Ministry of Sports marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Athlete grant",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Athlete grant",
+              "body": "Sports is a ministry, separate from education. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Athlete grant form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Athlete grant receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-entrepreneurship-microenterprise-and-small-business",
+      "name": "Ministry of Entrepreneurship, Microenterprise and Small Business",
+      "description": "Microenterprise is the MEI and Simples Nacional desk. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Briefcase",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "MEI registration",
+          "description": "MEI registration is filed with Ministry of Entrepreneurship, Microenterprise and Small Business. Microenterprise is the MEI and Simples Nacional desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Simples Nacional query",
+          "description": "Simples Nacional query is filed with Ministry of Entrepreneurship, Microenterprise and Small Business. Microenterprise is the MEI and Simples Nacional desk. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Small-business grant",
+          "description": "Small-business grant is filed with Ministry of Entrepreneurship, Microenterprise and Small Business. Microenterprise is the MEI and Simples Nacional desk. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the MEI registration file, so Ministry of Entrepreneurship, Microenterprise and Small Business sends the applicant back.",
+        "Simples Nacional query slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Small-business grant was issued without the stamp Ministry of Entrepreneurship, Microenterprise and Small Business requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Entrepreneurship, Microenterprise and Small Business will not open a MEI registration file from a phone photo alone.",
+        "Keep the stamped receipt for Simples Nacional query with the CPF until Ministry of Entrepreneurship, Microenterprise and Small Business marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File MEI registration",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for MEI registration",
+              "body": "Microenterprise is the MEI and Simples Nacional desk. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the MEI registration form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the MEI registration receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-fishing-and-aquaculture",
+      "name": "Ministry of Fishing and Aquaculture",
+      "description": "Fishing and aquaculture are a ministry again, not a unit of agriculture. Residents open the file in Brasília and must show the CPF.",
+      "icon": "Fish",
+      "accent": "#1d4ed8",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is filed with Ministry of Fishing and Aquaculture. Fishing and aquaculture are a ministry again, not a unit of agriculture. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Aquaculture permit",
+          "description": "Aquaculture permit is filed with Ministry of Fishing and Aquaculture. Fishing and aquaculture are a ministry again, not a unit of agriculture. Residents open the file in Brasília and must show the CPF."
+        },
+        {
+          "name": "Closed-season certificate",
+          "description": "Closed-season certificate is filed with Ministry of Fishing and Aquaculture. Fishing and aquaculture are a ministry again, not a unit of agriculture. Residents open the file in Brasília and must show the CPF."
+        }
+      ],
+      "commonIssues": [
+        "The CPF spelling does not match the Fishing licence file, so Ministry of Fishing and Aquaculture sends the applicant back.",
+        "Aquaculture permit slots in Brasília fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Closed-season certificate was issued without the stamp Ministry of Fishing and Aquaculture requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CPF. Ministry of Fishing and Aquaculture will not open a Fishing licence file from a phone photo alone.",
+        "Keep the stamped receipt for Aquaculture permit with the CPF until Ministry of Fishing and Aquaculture marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Fishing licence",
+              "body": "Fishing and aquaculture are a ministry again, not a unit of agriculture. Residents open the file in Brasília and must show the CPF. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CPF to the form",
+              "body": "The name and number on the CPF must match the Fishing licence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Fishing licence receipt before you leave Brasília. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
